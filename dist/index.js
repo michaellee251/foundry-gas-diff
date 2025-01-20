@@ -432,7 +432,7 @@ exports.computeDiffs = exports.loadReports = exports.variation = void 0;
 const orderBy_1 = __importDefault(__nccwpck_require__(94791));
 const minimatch_1 = __nccwpck_require__(4501);
 const reportHeaderRegex = /^\| .+:.+ contract +\|/gi;
-const reportSeparatorRegex = /^[\|╭╰]---/;
+const reportSeparatorRegex = /^(?:[\|╭╰+][-=]+|\|[\s|]+$)/;
 const variation = (current, previous) => {
     const delta = current - previous;
     return {
